@@ -27,10 +27,6 @@ data_visual.py            Расширенная визуализация: 5 т�
 data_draw.py              Ручное рисование на графиках (режим карандаша)
 report.txt                Текстовый отчёт анализа (генерируется dataset.py)
 requirements.txt          Зависимости Python
-output_graphs/            Сохранённые графики (graphHH_MM_SS.png)
-screenshots/              Реальные скриншоты окон GUI
-docs/                     Отчёт и индивидуальное задание (.docx)
-verification_report.txt   Полный отчёт о проверке
 ```
 
 ---
