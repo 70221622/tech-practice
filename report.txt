@@ -1,0 +1,166 @@
+Первичный анализ датасета
+==============================
+
+Файл данных: dataset.csv
+Размер датасета: 1000 строк, 8 колонок
+
+Колонки датасета:
+- Unnamed: 0: технический индекс
+- Screen Size (inches): аналитический признак
+- RAM (GB): аналитический признак
+- Storage (GB): аналитический признак
+- Processor: аналитический признак
+- Camera Setup: аналитический признак
+- Price (USD): аналитический признак
+- Rating: аналитический признак
+
+Типы данных:
+- Unnamed: 0: int64
+- Screen Size (inches): float64
+- RAM (GB): int64
+- Storage (GB): int64
+- Processor: str
+- Camera Setup: str
+- Price (USD): float64
+- Rating: float64
+
+Пропущенные значения:
+- Unnamed: 0: 0
+- Screen Size (inches): 0
+- RAM (GB): 0
+- Storage (GB): 0
+- Processor: 0
+- Camera Setup: 0
+- Price (USD): 0
+- Rating: 0
+
+Числовые колонки для анализа:
+- Screen Size (inches)
+- RAM (GB)
+- Storage (GB)
+- Price (USD)
+- Rating
+
+Статистика числовых колонок:
+
+Screen Size (inches)
+  Среднее: 6.27
+  Медиана: 6.30
+  Стандартное отклонение: 0.73
+
+RAM (GB)
+  Среднее: 9.17
+  Медиана: 8.00
+  Стандартное отклонение: 4.36
+
+Storage (GB)
+  Среднее: 374.40
+  Медиана: 256.00
+  Стандартное отклонение: 336.32
+
+Price (USD)
+  Среднее: 1077.26
+  Медиана: 1068.41
+  Стандартное отклонение: 523.16
+
+Rating
+  Среднее: 3.98
+  Медиана: 4.00
+  Стандартное отклонение: 0.58
+
+Категориальные колонки:
+- Processor
+- Camera Setup
+
+Частоты категориальных значений:
+
+Processor
+  Helio G99: 301
+  Dimensity 920: 277
+  Snapdragon 8 Gen 2: 55
+  A15 Bionic: 54
+  Tensor G1: 48
+  Exynos 2200: 44
+  Snapdragon 7 Gen 1: 44
+  Tensor G2: 40
+  Snapdragon 8+ Gen 1: 39
+  Dimensity 1080: 35
+  Dimensity 9000: 33
+  A16 Bionic: 30
+
+Camera Setup
+  48MP + 16MP + 5MP: 25
+  12MP + 50MP + 2MP: 24
+  200MP + 50MP + 2MP: 23
+  200MP + 8MP + 2MP: 22
+  12MP + 50MP + 5MP: 20
+  48MP + 8MP + 5MP: 20
+  108MP + 8MP + 2MP: 19
+  50MP + 50MP + 2MP: 19
+  48MP + 16MP + 8MP: 19
+  64MP + 16MP + 8MP: 18
+  48MP + 12MP + 8MP: 18
+  108MP + 16MP + 8MP: 18
+  48MP + 50MP + 2MP: 18
+  48MP + 8MP + 2MP: 17
+  12MP + 16MP + 5MP: 17
+  12MP + 8MP + 5MP: 16
+  50MP + 50MP + 5MP: 16
+  64MP + 12MP + 8MP: 16
+  108MP + 16MP + 5MP: 16
+  64MP + 50MP + 2MP: 16
+  12MP + 50MP + 8MP: 16
+  200MP + 8MP + 5MP: 16
+  200MP + 16MP + 8MP: 15
+  64MP + 8MP + 2MP: 15
+  12MP + 16MP + 2MP: 15
+  108MP + 12MP + 8MP: 15
+  50MP + 16MP + 2MP: 15
+  108MP + 50MP + 2MP: 15
+  200MP + 8MP + 8MP: 15
+  64MP + 50MP + 8MP: 15
+  64MP + 12MP + 2MP: 15
+  48MP + 12MP + 2MP: 14
+  200MP + 16MP + 2MP: 14
+  48MP + 8MP + 8MP: 14
+  12MP + 8MP + 2MP: 14
+  108MP + 12MP + 2MP: 14
+  48MP + 50MP + 5MP: 14
+  12MP + 8MP + 8MP: 14
+  200MP + 16MP + 5MP: 14
+  108MP + 16MP + 2MP: 13
+  50MP + 12MP + 8MP: 13
+  50MP + 8MP + 5MP: 13
+  50MP + 12MP + 5MP: 12
+  12MP + 16MP + 8MP: 12
+  64MP + 16MP + 5MP: 12
+  108MP + 8MP + 8MP: 12
+  64MP + 16MP + 2MP: 12
+  108MP + 50MP + 5MP: 12
+  50MP + 16MP + 8MP: 12
+  12MP + 12MP + 2MP: 12
+  108MP + 50MP + 8MP: 11
+  64MP + 8MP + 8MP: 11
+  12MP + 12MP + 5MP: 11
+  200MP + 12MP + 5MP: 11
+  50MP + 8MP + 8MP: 11
+  200MP + 12MP + 2MP: 10
+  48MP + 12MP + 5MP: 10
+  12MP + 12MP + 8MP: 10
+  108MP + 12MP + 5MP: 10
+  64MP + 12MP + 5MP: 10
+  48MP + 50MP + 8MP: 10
+  64MP + 8MP + 5MP: 10
+  200MP + 50MP + 5MP: 10
+  50MP + 50MP + 8MP: 10
+  108MP + 8MP + 5MP: 10
+  64MP + 50MP + 5MP: 10
+  50MP + 16MP + 5MP: 9
+  200MP + 12MP + 8MP: 9
+  50MP + 8MP + 2MP: 7
+  50MP + 12MP + 2MP: 7
+  200MP + 50MP + 8MP: 6
+  48MP + 16MP + 2MP: 6
+
+Технические колонки:
+- Unnamed: 0: используется как индекс и не включается в содержательную статистику.
